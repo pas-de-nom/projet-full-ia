@@ -1,0 +1,22 @@
+body, html {
+    margin:0; padding:0; height:100%; font-family:'Poppins', sans-serif;
+    background: linear-gradient(160deg, #0b0f1a, #1a2233);
+    display:flex; justify-content:center; align-items:center;
+  }
+  section.app {
+    width:800px; text-align:center;
+    background: linear-gradient(135deg, rgb(3, 4, 44), rgb(8, 57, 161));
+    border-radius:20px; padding:40px 20px;
+    box-shadow:0 16px 48px rgba(0,0,0,0.6);
+  }
+  #app-title {
+    font-size:2.5rem; font-weight:700;
+    background:linear-gradient(90deg,#6ee7ff,#ff7ab6);
+    -webkit-background-clip:text; -webkit-text-fill-color:transparent;
+    margin-bottom:24px;
+  }
+  #player-frame {
+    border-radius:20px; width:100%; max-width:800px; height:380px; border:none;
+    box-shadow:0 12px 36px rgba(0,0,0,0.5); transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  #player-frame:hover { transform: scale(1.09); box-shadow:0 16px 48px rgba(0,0,0,0.7); }
